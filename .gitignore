@@ -1,0 +1,56 @@
+@'
+# Secrets & local environment (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Competition data & large local media
+/dataset/
+dataset.zip
+
+# Submission packages & generated artifacts
+/submission/
+/log.txt
+/agent-trace/
+/output.csv
+/output_v2.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+*.zip
+
+# Run traces, checkpoints, caches & logs
+code/traces/
+*.log
+
+# Dev/temp evaluation & scratch outputs
+code/evaluation/dev_sample_output.csv
+code/evaluation/*_backup.md
+*.tmp
+*.bak
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+'@ | Set-Content -Path .gitignore -Encoding UTF8
